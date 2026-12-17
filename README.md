@@ -204,3 +204,7 @@ docs/           Product and risk model notes
 - Page checks are intentionally shallow to avoid aggressive crawling.
 - Social profile extraction is best-effort from homepage links only.
 - The content overlay's "View details" action is a placeholder; the toolbar popup is the canonical detail view.
+
+## License
+
+The [MIT License](LICENSE) covers the original browser extension, API and shared package. Include the license and relevant third-party notices with redistributed builds.
