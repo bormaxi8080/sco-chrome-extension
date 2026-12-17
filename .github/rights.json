@@ -1,0 +1,10 @@
+{
+  "LICENSE": "fa8119cb917d45616efb25fe67f0ae4a1c02fdbfc13cbfdb3dae6ee30d200425",
+  "THIRD_PARTY_NOTICES.md": "057807f395050eeeded6b94d8049ec18752bc83b62e4aa72b1f993f582322bb7",
+  "apps/api/package.json": "8d46a52d90c7afcd3e637ad1bd457eb4e1d9f1abb9e6df54c413daef56552e87",
+  "apps/extension/package.json": "23f4bf861f906c6559b4dd8a7fe06d95c1e36832e7db6382d9caf170cf8c8887",
+  "apps/extension/public/manifest.json": "0936abb29e128cb35ce95e965a02f4f76405bb0eefd7fa939b33bf2e12a6f2d1",
+  "package-lock.json": "ecd80e9560a9c2017546accf808dd01be998acd536edd805ef1ec05825c630cd",
+  "package.json": "35168f105d44e710e9d2f0370f1964c92be84328eba5495ce833fd1fd2ee6be5",
+  "packages/shared/package.json": "1c4c730932e288fe5cda8ae32be60e20ad58eb998ded075a6847394ca0788e93"
+}

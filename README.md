@@ -214,4 +214,6 @@ Distribute the entire `apps/extension/dist/` directory. It includes `LICENSE`, [
 
 Run `npm run check:licenses -w @sco/extension` to check an existing build without repairing missing files. After a dependency change, review the generated inventory, installed license texts and helper code. From `apps/extension`, use `node scripts/notices.mjs --preview` to inspect proposed notices. Review any change to the package list or license type before updating the script and the root notices together. Rebuild before distributing.
 
+The [rights review workflow](.github/workflows/rights.yml) checks tracked notices, media, manifest and dependency files, builds the extension and tests incomplete copies. Run `python3 -I .github/check_rights.py` from the root and `npm run test:licenses -w @sco/extension` after a production build. Follow the [review procedure](.github/RIGHTS_REVIEW.md) before accepting inventory changes.
+
 See the [changelog](CHANGELOG.md) for release history.

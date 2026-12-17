@@ -1,6 +1,6 @@
 {
   "name": "source-credibility-overlay",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "license": "MIT",
   "private": true,
   "description": "Chrome extension and backend API for transparent source credibility signals.",

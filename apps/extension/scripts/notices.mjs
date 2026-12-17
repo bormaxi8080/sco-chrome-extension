@@ -5,7 +5,8 @@ import { resolve } from "node:path";
 
 const extension = fileURLToPath(new URL("../", import.meta.url));
 const root = resolve(extension, "../..");
-const dist = resolve(extension, "dist");
+const dist = process.argv[2] === "--check" && process.argv[3]
+  ? resolve(process.argv[3]) : resolve(extension, "dist");
 const read = (dir, name) => readFileSync(resolve(dir, name), "utf8").replaceAll("\r\n", "\n");
 const json = (dir, name) => JSON.parse(read(dir, name));
 const mode = process.argv[2] ?? "--package";
