@@ -130,9 +130,10 @@ POST http://localhost:8080/v1/domains/example.com/refresh
 
 ## Extension Development
 
-Build the extension:
+From the repository root, install with `npm ci` and build the extension:
 
 ```bash
+npm run build -w @sco/shared
 npm run build -w @sco/extension
 ```
 
@@ -208,3 +209,9 @@ docs/           Product and risk model notes
 ## License
 
 The [MIT License](LICENSE) covers the original browser extension, API and shared package. Include the license and relevant third-party notices with redistributed builds.
+
+Distribute the entire `apps/extension/dist/` directory. It includes `LICENSE`, [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) and the generated `licenses.json` for dependencies present in the JavaScript chunks. The notices also cover the injected Vite modulepreload helper. API dependencies and build-only packages are outside this browser distribution.
+
+Run `npm run check:licenses -w @sco/extension` to check an existing build without repairing missing files. After a dependency change, review the generated inventory, installed license texts and helper code. From `apps/extension`, use `node scripts/notices.mjs --preview` to inspect proposed notices. Review any change to the package list or license type before updating the script and the root notices together. Rebuild before distributing.
+
+See the [changelog](CHANGELOG.md) for release history.

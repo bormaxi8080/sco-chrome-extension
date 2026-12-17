@@ -1,7 +1,7 @@
 {
   "manifest_version": 3,
   "name": "Source Credibility Overlay",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Shows transparent credibility signals for the current source.",
   "action": {
     "default_popup": "src/popup/index.html",

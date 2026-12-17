@@ -5,6 +5,7 @@ import { defineConfig } from "vite";
 export default defineConfig({
   plugins: [react()],
   build: {
+    license: { fileName: "licenses.json" },
     outDir: "dist",
     emptyOutDir: true,
     rollupOptions: {
